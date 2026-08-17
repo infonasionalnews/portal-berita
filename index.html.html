@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Berita Utama</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f4f4f9; color: #333; line-height: 1.6; }
+        
+        /* Header & Navigation */
+        header { background: #1a1a1a; color: white; padding: 20px 0; text-align: center; }
+        header h1 { font-size: 2.2rem; text-transform: uppercase; letter-spacing: 2px; }
+        nav { background: #c82333; display: flex; justify-content: center; position: sticky; top: 0; z-index: 100; }
+        nav a { color: white; padding: 12px 20px; text-decoration: none; font-weight: bold; text-transform: uppercase; font-size: 0.9rem; }
+        nav a:hover { background: #a71d2a; }
+
+        /* Layout Main */
+        .container { max-width: 1100px; margin: 20px auto; padding: 0 15px; display: grid; grid-template-columns: 2fr 1fr; gap: 20px; }
+        
+        /* Featured & News Feed */
+        .card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .card img { width: 100%; height: 200px; object-fit: cover; }
+        .card-content { padding: 15px; }
+        .category { color: #c82333; font-weight: bold; font-size: 0.8rem; text-transform: uppercase; }
+        .card h2 { font-size: 1.4rem; margin: 5px 0 10px; }
+        .card p { color: #666; font-size: 0.95rem; }
+
+        /* Sidebar */
+        .sidebar-section { background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 20px; }
+        .sidebar-section h3 { border-bottom: 2px solid #c82333; padding-bottom: 8px; margin-bottom: 12px; font-size: 1.1rem; }
+        .trending-item { padding: 8px 0; border-bottom: 1px solid #eee; display: flex; gap: 10px; }
+        .trending-item:last-child { border: none; }
+        .trending-num { font-weight: bold; font-size: 1.2rem; color: #c82333; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container { grid-template-columns: 1fr; }
+            nav { flex-wrap: wrap; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>INFONASINAL_NEWS</h1>
+    </header>
+
+    <nav>
+        <a href="#">Beranda</a>
+        <a href="#">Nasional</a>
+        <a href="#">Teknologi</a>
+        <a href="#">Ekonomi</a>
+        <a href="#">Olahraga</a>
+    </nav>
+
+    <div class="container">
+        <!-- Main Content (Berita Utama) -->
+        <main>
+            <article class="card">
+                <img src="https://via.placeholder.com/800x400" alt="Gambar Berita Utama">
+                <div class="card-content">
+                    <span class="category">Teknologi</span>
+                    <h2>Perkembangan AI Semakin Membantu Produktivitas Kerja</h2>
+                    <p>Teknologi kecerdasan buatan kini semakin diintegrasikan ke berbagai sektor industri untuk meningkatkan efisiensi dan inovasi...</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-content">
+                    <span class="category">Ekonomi</span>
+                    <h2>Pasar Saham Menunjukkan Tren Positif Pekan Ini</h2>
+                    <p>Indeks saham gabungan mengalami kenaikan signifikan dipicu oleh laporan keuangan kuartalan perusahaan-perusahaan besar...</p>
+                </div>
+            </article>
+        </main>
+
+        <!-- Sidebar (Berita Populer / Trending) -->
+        <aside>
+            <div class="sidebar-section">
+                <h3>Terpopuler</h3>
+                <div class="trending-item">
+                    <span class="trending-num">1</span>
+                    <p>Tips Menjaga Kesehatan di Musim Pancaroba</p>
+                </div>
+                <div class="trending-item">
+                    <span class="trending-num">2</span>
+                    <p>Hasil Pertandingan Liga Champions Tadi Malam</p>
+                </div>
+                <div class="trending-item">
+                    <span class="trending-num">3</span>
+                    <p>Inovasi Mobil Listrik Terbaru Resmi Meluncur</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+</body>
+</html>
